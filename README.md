@@ -1,4 +1,3 @@
-### Augustin Negura
 
 Software engineer in Moldova (B.S. Computer Science, ULIM '26).  
 Main stack: TypeScript, React / React Native, PostgreSQL, Python, Rust.
